@@ -1,52 +1,52 @@
 // Daftar foto & caption romantis
 const memories = [
   {
-    src: "gambar/foto1.png",
+    src: "foto1.png",
     caption: "Dia nih orang paling favorit yang selalu aku bawa ke tahun baru.",
     location: "Pantai • Hari Cerah"
   },
   {
-    src: "gambar/foto2.png",
+    src: "foto2.png",
     caption: "Peace dulu, semoga di 2027 kita makin kompak dan makin bahagia.",
     location: "Pantai • Momen Favorit"
   },
   {
-    src: "gambar/foto3.png",
+    src: "foto3.png",
     caption: "Senderan paling nyaman buat nutup tahun kemarin dan mulai tahun baru.",
     location: "Pantai • Menunggu Senja"
   },
   {
-    src: "gambar/foto4.png",
+    src: "foto4.png",
     caption: "Semoga hati kita selalu setenang sore itu di sepanjang 2027.",
     location: "Pantai • Sore Tenang"
   },
   {
-    src: "gambar/foto5.png",
+    src: "foto5.png",
     caption: "Langitnya cantik banget, tapi tetap kamu alasan utamaku tersenyum.",
     location: "Pantai • Golden Hour"
   },
   {
-    src: "gambar/foto6.png",
+    src: "foto6.png",
     caption: "Pegang terus tanganku ya, melewati semua musim di tahun 2027.",
     location: "Pantai • Siluet Sunset"
   },
   {
-    src: "gambar/foto7.png",
+    src: "foto7.png",
     caption: "Foto bareng sunset, berharap semua mimpi indah kita segera tercapai.",
     location: "Pantai • Senja Merah"
   },
   {
-    src: "gambar/foto8.png",
+    src: "foto8.png",
     caption: "Semoga langkah kita di tahun baru ini selalu bebas dan penuh tawa.",
     location: "Air Terjun • Petualangan"
   },
   {
-    src: "gambar/foto9.png",
+    src: "foto9.png",
     caption: "Basah kuyup nggak masalah, asal kamu selalu ada di sampingku.",
     location: "Air Terjun • Bareng Kamu"
   },
   {
-    src: "gambar/foto10.png",
+    src: "foto10.png",
     caption: "Happy New Year, Nadin! Terima kasih sudah jadi teman perjalanan terbaikku.",
     location: "Air Terjun • Awal yang Baru"
   }
